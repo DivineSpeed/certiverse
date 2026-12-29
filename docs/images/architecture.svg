@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="t d"><title id="t">CertiVerse architecture</title><desc id="d">Administrators, institutions and students sign transactions with MetaMask to use a smart contract on Ethereum Sepolia. Certificates are stored on IPFS. Employers check a certificate without a wallet.</desc>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="1598" height="518" rx="20" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="380" y="40" width="420" height="440" rx="18" fill="#f7f5ff" stroke="#c4b5fd" stroke-width="1.75"/><text x="400" y="72" font-size="19" font-weight="600" fill="#6d28d9">React app</text>
+<rect x="1200" y="40" width="360" height="440" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.75"/><text x="1220" y="72" font-size="19" font-weight="600" fill="#334155">Decentralised services</text>
+<path d="M270 100H315V257" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round"/>
+<path d="M270 205H315V257" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round"/>
+<path d="M270 310H315V257" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round"/>
+<path d="M270 415H315V257" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round"/>
+<path d="M315 257H378" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M765 141H898" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M1110 141H1228" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="848" y="130" font-size="16" font-weight="600" text-anchor="middle" fill="#475569">to sign</text>
+<text x="1155" y="130" font-size="16" font-weight="600" text-anchor="middle" fill="#475569">signed</text>
+<path d="M765 271H1228" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="1000" y="260" font-size="16" font-weight="600" text-anchor="middle" fill="#475569">read only, no wallet needed</text>
+<path d="M765 401H1228" fill="none" stroke="#64748b" stroke-width="2.25" stroke-linejoin="round" marker-end="url(#m0)" marker-start="url(#m0)"/>
+<text x="1000" y="390" font-size="16" font-weight="600" text-anchor="middle" fill="#475569">certificate file</text>
+<rect x="40" y="60" width="230" height="80" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(56,84.0)" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="10" r="6.500"/><path d="M4 29c0-7 5-11 12-11s12 4 12 11"/></g>
+<text x="100" y="97.0" font-size="20" font-weight="600" fill="#1f2937">Administrator</text><text x="100" y="120.0" font-size="16" fill="#64748b">approves institutions</text>
+<rect x="40" y="165" width="230" height="80" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(56,189.0)" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 16 4l13 8zM6 12v13M12.500 12v13M19.500 12v13M26 12v13M3 28h26"/></g>
+<text x="100" y="202.0" font-size="20" font-weight="600" fill="#1f2937">Institution</text><text x="100" y="225.0" font-size="16" fill="#64748b">issues certificates</text>
+<rect x="40" y="270" width="230" height="80" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(56,294.0)" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 16 6l14 6-14 6zM8 15v8c4 4 12 4 16 0v-8M30 12v9"/></g>
+<text x="100" y="307.0" font-size="20" font-weight="600" fill="#1f2937">Student</text><text x="100" y="330.0" font-size="16" fill="#64748b">owns certificates</text>
+<rect x="40" y="375" width="230" height="80" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(56,399.0)" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="10"/><path d="M21.500 21.500 29 29M10 14l3 3 5-6"/></g>
+<text x="100" y="412.0" font-size="20" font-weight="600" fill="#1f2937">Employer</text><text x="100" y="435.0" font-size="16" fill="#64748b">checks certificates</text>
+<rect x="415" y="95" width="350" height="92" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(431,125.0)" fill="none" stroke="#6d28d9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="26" height="24" rx="4"/><path d="M3 12h26M12 12v16"/></g>
+<text x="475" y="138.0" font-size="20" font-weight="600" fill="#1f2937">Dashboards</text><text x="475" y="161.0" font-size="16" fill="#64748b">administrator, institution, student</text>
+<rect x="415" y="225" width="350" height="92" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(431,255.0)" fill="none" stroke="#6d28d9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="10"/><path d="M21.500 21.500 29 29M10 14l3 3 5-6"/></g>
+<text x="475" y="268.0" font-size="20" font-weight="600" fill="#1f2937">Public check</text><text x="475" y="291.0" font-size="16" fill="#64748b">by certificate number or QR code</text>
+<rect x="415" y="355" width="350" height="92" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(431,385.0)" fill="none" stroke="#6d28d9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="10" height="10" rx="1.500"/><rect x="19" y="3" width="10" height="10" rx="1.500"/><rect x="3" y="19" width="10" height="10" rx="1.500"/><path d="M19 19h4v4M29 19v10H19v-3M25 25h4"/></g>
+<text x="475" y="398.0" font-size="20" font-weight="600" fill="#1f2937">Certificate builder</text><text x="475" y="421.0" font-size="16" fill="#64748b">document with its QR code</text>
+<rect x="900" y="95" width="210" height="92" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g transform="translate(916,125.0)" fill="none" stroke="#e2761b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h22a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h17v4M22 18h7"/></g>
+<text x="960" y="138.0" font-size="20" font-weight="600" fill="#1f2937">MetaMask</text><text x="960" y="161.0" font-size="16" fill="#64748b">wallet</text>
+<rect x="1230" y="95" width="300" height="222" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path transform="translate(1246,190.0) scale(1.3333)" d="M11.944 17.97L4.58 13.62 11.943 24l7.37-10.38-7.372 4.35h.003zM12.056 0L4.69 12.223l7.365 4.354 7.365-4.35L12.056 0z" fill="#3c3c3d"/>
+<text x="1290" y="203.0" font-size="20" font-weight="600" fill="#1f2937">Smart contract</text><text x="1290" y="226.0" font-size="16" fill="#64748b">on Ethereum Sepolia</text>
+<rect x="1230" y="355" width="300" height="92" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path transform="translate(1246,385.0) scale(1.3333)" d="M12 0L1.608 6v12L12 24l10.392-6V6zm-1.073 1.445h.001a1.8 1.8 0 002.138 0l7.534 4.35a1.794 1.794 0 000 .403l-7.535 4.35a1.8 1.8 0 00-2.137 0l-7.536-4.35a1.795 1.795 0 000-.402zM21.324 7.4c.109.08.226.147.349.201v8.7a1.8 1.8 0 00-1.069 1.852l-7.535 4.35a1.8 1.8 0 00-.349-.2l-.009-8.653a1.8 1.8 0 001.07-1.851zm-18.648.048l7.535 4.35a1.8 1.8 0 001.069 1.852v8.7c-.124.054-.24.122-.349.202l-7.535-4.35a1.8 1.8 0 00-1.069-1.852v-8.7c.124-.054.24-.122.35-.202z" fill="#469ea2"/>
+<text x="1290" y="398.0" font-size="20" font-weight="600" fill="#1f2937">IPFS</text><text x="1290" y="421.0" font-size="16" fill="#64748b">through Pinata</text>
+</svg>
